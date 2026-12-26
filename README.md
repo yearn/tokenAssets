@@ -22,7 +22,7 @@ SVG files are also available, but they are larger and slower to load and can hur
 
 The repo comes with two different server systems in `_config`:
 
--   a `golang` server, that serve the assets from github
+-   a `golang` server, that serves the assets from github
 -   a `node` server, configured to work with Vercel. If you want to self host, here is the config we are using:
 
 ```
