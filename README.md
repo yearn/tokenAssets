@@ -13,16 +13,16 @@ Currently the API/CDN endpoint is at:
 https://token-assets-one.vercel.app/api/token/[chainID]/[tokenAddress]/[fileName].[ext]
 ```
 
-## Usage
+## Format notes
 
 It's recommended to use PNG files. They are smaller and faster to load, come in two sizes (32x32 and 128x128) and are supported by all browsers.
-SVG files are also available, but they are larger and slower to load and can hurt performances for poorly optimized assets or very complex ones (ex: curvefi icon).
+SVG files are also available, but they are larger and slower to load and can hurt performance for poorly optimized assets or very complex ones (ex: curvefi icon).
 
 ## (Self) Hosting
 
 The repo comes with two different server systems in `_config`:
 
--   a `golang` server, that serve the assets from github
+-   a `golang` server, that serves the assets from github
 -   a `node` server, configured to work with Vercel. If you want to self host, here is the config we are using:
 
 ```
@@ -63,7 +63,7 @@ Environment Variables: None
 -   81457: Blast
 -   98866: Plume
 -   1380012617: Rari
--	btcm: Bitcoin
+-   btcm: Bitcoin
 
 ## Contributing
 
